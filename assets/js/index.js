@@ -264,16 +264,22 @@ console.log(robotCharacters);
 femaleCharacters.forEach((femaleCharacter) => {
   for (let j = 0; j < charactersNames.length; j++) {
     if (femaleCharacter.name === charactersNames[j]) {
-      console.log(charactersNames[j], femaleCharacter.name);
       charactersNames.splice(j, 1);
-      console.log("here", charactersNames, charactersNames.length);
     }
   }
 });
 
 console.log("<---- ESERCIZIO 9 ---->");
-console.log("here", charactersNames, charactersNames.length);
+console.log(charactersNames, charactersNames.length);
 
 /* --EXTRA-- ESERCIZIO 10
   Crea una funzionalità che selezioni un elemento casuale dall'array "starWarsCharacters" e ne stampi in console le proprietà in modo discorsivo (a tuo piacimento).
 */
+
+function randomCharacter(obj) {
+  const randomNumber = Math.floor(Math.random() * 11);
+  console.log(randomNumber, obj[randomNumber]);
+}
+
+console.log("<---- ESERCIZIO 10 ---->");
+console.log(randomCharacter(starWarsCharacters));
