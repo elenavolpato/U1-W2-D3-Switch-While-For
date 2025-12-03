@@ -260,17 +260,18 @@ console.log(robotCharacters);
   Utilizzando gli elementi presenti nell'array "femaleCharacters" rimuovi dall'array "charactersNames" le stringhe corrispondenti a personaggi con lo stesso nome.
   Una volta fatto crea un console.log per controllare la proprietà length di "charactersNames" prima e dopo l'operazione.
 */
+const maleCharactersNames = Object.assign(charactersNames);
 
 femaleCharacters.forEach((femaleCharacter) => {
   for (let j = 0; j < charactersNames.length; j++) {
     if (femaleCharacter.name === charactersNames[j]) {
-      charactersNames.splice(j, 1);
+      maleCharactersNames.splice(j, 1);
     }
   }
 });
 
 console.log("<---- ESERCIZIO 9 ---->");
-console.log(charactersNames, charactersNames.length);
+console.log(maleCharactersNames, maleCharactersNames.length);
 
 /* --EXTRA-- ESERCIZIO 10
   Crea una funzionalità che selezioni un elemento casuale dall'array "starWarsCharacters" e ne stampi in console le proprietà in modo discorsivo (a tuo piacimento).
