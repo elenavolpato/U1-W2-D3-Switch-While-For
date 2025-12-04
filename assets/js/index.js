@@ -278,9 +278,9 @@ console.log(maleCharactersNames, maleCharactersNames.length);
 */
 
 function randomCharacter(obj) {
-  const randomNumber = Math.floor(Math.random() * 11);
+  const randomNumber = Math.floor(Math.random() * obj.length);
   console.log(randomNumber, obj[randomNumber]);
 }
 
 console.log("<---- ESERCIZIO 10 ---->");
-console.log(randomCharacter(starWarsCharacters));
+randomCharacter(starWarsCharacters);
